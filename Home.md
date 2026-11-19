@@ -1,5 +1,3 @@
-## AI Async
-
 AI Async runs callbacks in another PHP request and stores job status so a
 module can check for a result later. Install and enable it alongside AI on
 PHP 8.2 or later.
